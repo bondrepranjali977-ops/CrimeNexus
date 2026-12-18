@@ -1,0 +1,12 @@
+transaction_date,sender_name,sender_account,receiver_name,receiver_account,amount,bank_name,notes
+2026-12-01,Aarav Mehta,ACCT-99010011,Karan Malhotra,ACCT-99010022,450000,Zenith Finserv,Synthetic transfer batch TX-01
+2026-12-02,Aarav Mehta,ACCT-99010011,Karan Malhotra,ACCT-99010022,425000,Zenith Finserv,Synthetic transfer batch TX-02
+2026-12-03,Karan Malhotra,ACCT-99010022,Devansh Sharma,ACCT-99010033,310000,Zenith Finserv,Synthetic vendor disbursement TX-03
+2026-12-04,Rohan Kapoor,ACCT-99010044,Priya Deshmukh,ACCT-99010055,185000,Apex Logistics,Synthetic clearance retainer TX-04
+2026-12-05,Priya Deshmukh,ACCT-99010055,Siddharth Rao,ACCT-99010066,175000,North Dock Warehousing,Synthetic storage settlement TX-05
+2026-12-06,Kabir Verma,ACCT-99010077,Aarav Mehta,ACCT-99010011,290000,Meridian Exports,Synthetic shared account credit TX-06
+2026-12-07,Vikram Nair,ACCT-99010088,Kabir Verma,ACCT-99010077,260000,Zenith Finserv,Synthetic intermediary transfer TX-07
+2026-12-08,Tariq Hussain,ACCT-99010099,Siddharth Rao,ACCT-99010066,140000,Harbor Freight Co,Synthetic freight settlement TX-08
+2026-12-09,Devansh Sharma,ACCT-99010033,Neha Kulkarni,ACCT-99010100,95000,Bluewave Telecom,Synthetic comms billing TX-09
+2026-12-10,Aarav Mehta,ACCT-99010011,Rohan Kapoor,ACCT-99010044,380000,Meridian Exports,Synthetic clearing transfer TX-10
+2026-12-10,Aarav Mehta,ACCT-99010011,Rohan Kapoor,ACCT-99010044,380000,Meridian Exports,Synthetic clearing transfer TX-10

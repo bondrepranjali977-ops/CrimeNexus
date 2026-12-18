@@ -1,0 +1,11 @@
+case_id,fir_number,incident_date,suspect_name,phone_number,organization,location,narrative
+CNX-2026-0001,FIR-2026-101,2026-11-28,Aarav Mehta,+91-9811100011,Meridian Exports,Andheri East Mumbai,Synthetic FIR: Aarav Mehta coordinated dispatch manifests at Andheri East Mumbai with Rohan Kapoor (rohan.kapoor@meridian-synth.demo) using @aarav_nexus.
+CNX-2026-0001,FIR-2026-102,28/11/2026,rohan kapoor,9811100012,Meridian Exports,Andheri East Mumbai,Synthetic FIR: Variant casing entry for rohan kapoor linked to Apex Logistics and bank account ACCT-99010011.
+CNX-2026-0001,FIR-2026-103,2026-11-29,Priya Deshmukh,+91-9811100013,Apex Logistics,Mumbai Port Trust,Synthetic FIR: Priya Deshmukh authorized gate pass for container batch NX-442 at Mumbai Port Trust.
+CNX-2026-0001,FIR-2026-104,2026-11-30,Karan Malhotra,+91-9811100014,Zenith Finserv,BKC Mumbai,Synthetic FIR: Karan Malhotra opened synthetic escrow ledger ACCT-99010022 at Zenith Finserv BKC Mumbai.
+CNX-2026-0001,FIR-2026-105,2026-12-01,Neha Kulkarni,+91-9811100015,Bluewave Telecom,Thane West,Synthetic FIR: Neha Kulkarni provisioned bulk enterprise SIM batch linked to +91-9811100011 and @neha_bw.
+CNX-2026-0001,FIR-2026-106,2026-12-02,Siddharth Rao,+91-9811100016,North Dock Warehousing,Navi Mumbai,Synthetic FIR: Siddharth Rao received diverted cargo consignments at North Dock Warehousing Navi Mumbai.
+CNX-2026-0001,FIR-2026-107,2026-12-03,ROHAN KAPOOR,+91-9811100012,Meridian Exports,Andheri East Mumbai,Synthetic FIR: Duplicate uppercase mention ROHAN KAPOOR flagged for analyst resolution review.
+CNX-2026-0001,FIR-2026-108,2026-12-04,Tariq Hussain,+91-9811100017,Harbor Freight Co,Mumbai Port Trust,Synthetic FIR: Tariq Hussain acted as freight broker between Siddharth Rao and Aarav Mehta.
+CNX-2026-0001,FIR-2026-109,2026-12-05,Devansh Sharma,+91-9811100018,Zenith Finserv,Lower Parel Mumbai,Synthetic FIR: Devansh Sharma co-signed synthetic vendor onboarding docs for Shell Vendor Alpha.
+CNX-2026-0001,FIR-2026-110,2026-12-06,Meera Joshi,+91-9811100019,Apex Logistics,Thane West,Synthetic FIR: Meera Joshi reported irregular invoice override involving Aarav Mehta and Karan Malhotra.

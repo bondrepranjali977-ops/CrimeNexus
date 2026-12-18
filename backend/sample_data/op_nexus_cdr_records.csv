@@ -1,0 +1,15 @@
+call_date,caller_name,caller_number,receiver_name,receiver_number,duration_sec,location
+2026-12-01,Aarav Mehta,+91-9811100011,Rohan Kapoor,+91-9811100012,342,Andheri East Mumbai
+2026-12-01,Aarav Mehta,+91-9811100011,Rohan Kapoor,+91-9811100012,185,Andheri East Mumbai
+2026-12-02,Aarav Mehta,+91-9811100011,Karan Malhotra,+91-9811100014,410,BKC Mumbai
+2026-12-02,Rohan Kapoor,9811100012,Priya Deshmukh,+91-9811100013,220,Mumbai Port Trust
+2026-12-03,Priya Deshmukh,+91-9811100013,Siddharth Rao,+91-9811100016,295,Navi Mumbai
+2026-12-03,Siddharth Rao,+91-9811100016,Tariq Hussain,+91-9811100017,178,Mumbai Port Trust
+2026-12-04,Neha Kulkarni,+91-9811100015,Aarav Mehta,+91-9811100011,164,Thane West
+2026-12-04,Karan Malhotra,+91-9811100014,Devansh Sharma,+91-9811100018,512,Lower Parel Mumbai
+2026-12-05,Kabir Verma,+91-9811100020,Aarav Mehta,+91-9811100011,240,Andheri East Mumbai
+2026-12-05,Kabir Verma,+91-9811100020,Vikram Nair,+91-9811100021,195,BKC Mumbai
+2026-12-06,Vikram Nair,+91-9811100021,Rohan Kapoor,+91-9811100012,315,Andheri East Mumbai
+2026-12-07,Rohan Kapoor,+91-9811100012,Aarav Mehta,+91-9811100011,280,Andheri East Mumbai
+2026-12-07,Devansh Sharma,+91-9811100018,Tariq Hussain,+91-9811100017,140,Navi Mumbai
+2026-12-08,Farhan Qureshi,+91-9811100011,Siddharth Rao,+91-9811100016,110,Navi Mumbai

@@ -1,0 +1,4 @@
+call_date,caller_name,caller_number,receiver_name,receiver_number,duration_sec,location
+2026-12-05,Sonia Kapoor,+91-9833000101,Arjun Deshpande,+91-9833000102,190,Pune Hinjewadi
+2026-12-06,Arjun Deshpande,+91-9833000102,Ritu Menon,+91-9833000103,215,Pune Camp
+2026-12-07,Sonia Kapoor,+91-9833000101,Ritu Menon,+91-9833000103,155,Pune Hinjewadi
